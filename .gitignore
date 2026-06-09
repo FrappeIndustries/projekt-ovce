@@ -76,6 +76,7 @@ mono_crash.*
 *.unitypackage
 *.unitypackage.meta
 *.app
+*.exe
 
 # Crashlytics generated file
 crashlytics-build.properties
@@ -104,3 +105,22 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ========== IDE / OS ==========
+.DS_Store
+Thumbs.db
+.idea/
+
+# ========== OPTIONAL (doporučené pro VR týmy) ==========
+# Lokální configy (např. ladění headsetu)
+*.local
+*.debug
+
+# Profiler captures (velké soubory)
+*.data
+*.raw
+
+# GPU capture tools (RenderDoc apod.)
+*.rdc
+
+.vscode
